@@ -1,5 +1,7 @@
 # Security Advisory: HTTP Response Splitting via Unvalidated Response Header Values (rouille)
 
+**Assigned CVE ID:** CVE-2026-66746
+
 ## Summary
 
 rouille writes response header values to the client without checking them for
